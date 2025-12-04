@@ -1,0 +1,88 @@
+body {
+  overflow-x: hidden;
+  overscroll-behavior: none;
+  margin: 0;
+  padding: 0;
+}
+ 
+.button1{
+  background-color: #48B3AF;
+  color: white;
+  font-size: 14px;
+  padding: 16px 0;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.button-disable {
+  opacity: 70%;
+}
+
+.otp-focus {
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #35e421;
+  gap: 5px;
+
+  & .circle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #35e421;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+  }
+}
+
+.otp-nfocus {
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #c9c9c9;
+  gap: 5px;
+
+  & .circle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #fff;
+    border: solid 2px #c9c9c9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #c9c9c9;
+    box-sizing: border-box;
+  }
+}
+
+.otp-input {
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  border-bottom: solid 2px #c9c9c9;
+  width: 45px;
+  height: 45px;
+  background-color: #fff;
+  color: #000000;
+  text-align: center;
+  font-weight: bold;
+}
+.otp-input-box {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  width: 28vw;
+  height: 22vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px 10px;
+  padding-bottom: 20px;
+  color: #000;
+  gap:10px;
+}
