@@ -1,6 +1,28 @@
 # Agaya
 
-A full stack web application
+A full-stack shopping web application built with a collaborative team of developers and designers.
+
+My contribution
+- Implemented authentication and authorization logic
+- Developed change-password features (frontend + backend)
+- Built address management pages
+- Integrated cart frontend with backend API
+- Developed checkout pages and workflow
+- Built product review pages
+- Create a black-box test plan for key flows
+- Documented checkout and review APIs using Swagger
+- Review pull requests
+
+Team & Credits
+- Thanapat Aupprathumwipanon - Lead Developer
+- Chayakorn Chaiyaphan - Designer
+- Nasapon Pitoonmanit - Designer
+- Kitkanaporn Umpaimungkorn - Designer
+- Krit Hnoorun - Full-stack Contributor
+- (Me) Sira Sasisakulporn - Full-stack Contributor
+- Pachara Auikim - Full-stack Contributor
+- Kritsada Chan-Inn - Full-stack Contributor
+- Tanwong Pattamamongkolchai - Full-stack Contributor
 
 ## Installation
 
@@ -10,7 +32,7 @@ A full stack web application
 git clone https://github.com/Pachara2103/Agaya.git
 ```
 
-## 2. Set up environment
+## 2. Set up the environment
 
 ### Create a new .env in the frontend
 
@@ -38,7 +60,7 @@ CLOUDINARY_API_SECRET = <YOUR_CLOUDINARY_API_SECRET>
 STRIPE_SECRET_KEY = <YOUR_STRIPE_SECRET_KEY>
 FRONTEND_URL = http://localhost:5173
 ```
-you can set your own frontend and backend port
+You can set your own frontend and backend ports
 <br>you have to set up your cloudinary for getting CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY and CLOUDINARY_API_SECRET</br>
 
 ## 3. Installation & run
@@ -58,7 +80,7 @@ you can set your own frontend and backend port
 ```
 
 
-### run on docker using docker-compose
+### run on Docker using docker-compose
 
 ```bash
   docker compose up --build
@@ -67,7 +89,7 @@ you can set your own frontend and backend port
 The client will be running on http://localhost:5173
  <br>The server will be running on http://localhost:5000</br>
 
-in docker-compose.yml you can set your own user and password for database
+In docker-compose.yml, you can set your own user and password for the database
 
 ```bash
 MONGO_URI=mongodb://<YOUR-USER-NAME>:<YOUR-PASSWORD>@mongodb:27017/<YOUR-DATABASE-NAME>?authSource=admin
